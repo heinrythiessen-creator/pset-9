@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horizon Trailer Factory - Call Agent</title>
+    <link rel="shortcut icon" href="images/billy.png" />
+    <link rel="stylesheet" href="css/call-agent.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-left">
+                <h1>🏭 Horizon Trailer Factory</h1>
+                <p class="subtitle">Call Agent Dashboard</p>
+            </div>
+            <div class="header-right">
+                <div class="agent-info">
+                    <span class="agent-name">Agent: <strong id="agentName">John Smith</strong></span>
+                    <div class="status-selector">
+                        <label>Status:</label>
+                        <select id="agentStatus">
+                            <option value="available">Available</option>
+                            <option value="on-call">On Call</option>
+                            <option value="break">On Break</option>
+                            <option value="offline">Offline</option>
+                        </select>
+                    </div>
+                </div>
+                <a href="index.html" class="home-link">← Back to Home</a>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <!-- Left Panel - Call Controls -->
+            <div class="left-panel">
+                <div class="call-control-section">
+                    <h2>Call Controls</h2>
+                    <div class="call-status" id="callStatus">
+                        <div class="status-indicator idle"></div>
+                        <span>Ready for calls</span>
+                    </div>
+                    <div class="call-timer" id="callTimer">00:00:00</div>
+                    
+                    <div class="call-buttons">
+                        <button class="btn btn-answer" id="answerBtn" disabled>
+                            <span class="btn-icon">📞</span> Answer Call
+                        </button>
+                        <button class="btn btn-end" id="endBtn" disabled>
+                            <span class="btn-icon">📵</span> End Call
+                        </button>
+                        <button class="btn btn-hold" id="holdBtn" disabled>
+                            <span class="btn-icon">⏸️</span> Hold
+                        </button>
+                        <button class="btn btn-transfer" id="transferBtn" disabled>
+                            <span class="btn-icon">↪️</span> Transfer
+                        </button>
+                    </div>
+
+                    <button class="btn btn-simulate" id="simulateBtn">
+                        🔔 Simulate Incoming Call
+                    </button>
+                </div>
+
+                <!-- Quick Actions -->
+                <div class="quick-actions-section">
+                    <h3>Quick Actions</h3>
+                    <div class="quick-actions">
+                        <button class="quick-btn" data-action="pricing">💰 Pricing Info</button>
+                        <button class="quick-btn" data-action="inventory">📦 Check Inventory</button>
+                        <button class="quick-btn" data-action="delivery">🚚 Delivery Status</button>
+                        <button class="quick-btn" data-action="warranty">🛡️ Warranty Info</button>
+                        <button class="quick-btn" data-action="custom">🔧 Custom Orders</button>
+                        <button class="quick-btn" data-action="parts">⚙️ Parts & Service</button>
+                    </div>
+                </div>
+
+                <!-- Call Statistics -->
+                <div class="stats-section">
+                    <h3>Today's Statistics</h3>
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <div class="stat-value" id="totalCalls">0</div>
+                            <div class="stat-label">Total Calls</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-value" id="avgDuration">0:00</div>
+                            <div class="stat-label">Avg Duration</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Center Panel - Customer Information -->
+            <div class="center-panel">
+                <div class="customer-info-section">
+                    <h2>Customer Information</h2>
+                    <div id="customerInfo" class="customer-details">
+                        <p class="no-call-message">No active call</p>
+                    </div>
+                </div>
+
+                <!-- Call Notes -->
+                <div class="notes-section">
+                    <h3>Call Notes</h3>
+                    <textarea id="callNotes" placeholder="Enter notes about this call..."></textarea>
+                    <div class="notes-actions">
+                        <button class="btn btn-save" id="saveNotesBtn" disabled>💾 Save Notes</button>
+                        <button class="btn btn-clear" id="clearNotesBtn">🗑️ Clear</button>
+                    </div>
+                </div>
+
+                <!-- Call Scripts -->
+                <div class="scripts-section">
+                    <h3>Call Scripts & Templates</h3>
+                    <div class="script-tabs">
+                        <button class="script-tab active" data-script="greeting">Greeting</button>
+                        <button class="script-tab" data-script="pricing">Pricing</button>
+                        <button class="script-tab" data-script="specs">Specifications</button>
+                        <button class="script-tab" data-script="closing">Closing</button>
+                    </div>
+                    <div class="script-content" id="scriptContent">
+                        <p><strong>Greeting Script:</strong></p>
+                        <p>"Thank you for calling Horizon Trailer Factory! My name is [Agent Name]. How may I assist you today?"</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Panel - Call History -->
+            <div class="right-panel">
+                <div class="history-section">
+                    <h2>Call History</h2>
+                    <div class="history-filter">
+                        <input type="text" id="searchHistory" placeholder="🔍 Search history...">
+                    </div>
+                    <div id="callHistory" class="call-history-list">
+                        <p class="no-history">No call history yet</p>
+                    </div>
+                </div>
+
+                <!-- Product Quick Reference -->
+                <div class="product-reference">
+                    <h3>Product Quick Reference</h3>
+                    <div class="product-list">
+                        <div class="product-item">
+                            <strong>Utility Trailers</strong>
+                            <span>5x8 to 7x16</span>
+                        </div>
+                        <div class="product-item">
+                            <strong>Enclosed Trailers</strong>
+                            <span>6x10 to 8.5x24</span>
+                        </div>
+                        <div class="product-item">
+                            <strong>Car Haulers</strong>
+                            <span>18-24 ft</span>
+                        </div>
+                        <div class="product-item">
+                            <strong>Dump Trailers</strong>
+                            <span>5x10 to 7x14</span>
+                        </div>
+                        <div class="product-item">
+                            <strong>Equipment Trailers</strong>
+                            <span>16-25 ft</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/call-agent.js"></script>
+</body>
+</html>
