@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horizon Trailers - Call Agent</title>
+    <link rel="stylesheet" href="css/call-agent.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="logo">
+                <h1>🚛 Horizon Trailers</h1>
+                <p class="tagline">Your Trusted Partner in Quality Trailers</p>
+            </div>
+            <div class="agent-status">
+                <span class="status-indicator online"></span>
+                <span>AI Agent Online</span>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <div class="chat-container">
+                <div class="chat-header">
+                    <h2>Customer Service Assistant</h2>
+                    <button id="clearChat" class="btn-clear">Clear Chat</button>
+                </div>
+
+                <div id="chatMessages" class="chat-messages">
+                    <div class="message agent-message">
+                        <div class="message-avatar">🤖</div>
+                        <div class="message-content">
+                            <p><strong>Horizon Trailers Assistant</strong></p>
+                            <p>Hello! I'm your virtual assistant for Horizon Trailers. I can help you with:</p>
+                            <ul>
+                                <li>Information about our trailer models and specifications</li>
+                                <li>Pricing and financing options</li>
+                                <li>Custom trailer orders and modifications</li>
+                                <li>Maintenance and warranty information</li>
+                                <li>Scheduling appointments or service</li>
+                                <li>Parts and accessories</li>
+                            </ul>
+                            <p>How can I assist you today?</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="chat-input-container">
+                    <div class="quick-actions">
+                        <button class="quick-btn" data-message="Tell me about your trailer models">Trailer Models</button>
+                        <button class="quick-btn" data-message="What are your prices?">Pricing</button>
+                        <button class="quick-btn" data-message="Do you offer financing?">Financing</button>
+                        <button class="quick-btn" data-message="I need a custom trailer">Custom Orders</button>
+                    </div>
+                    <div class="input-row">
+                        <input type="text" id="userInput" placeholder="Type your message here..." autocomplete="off">
+                        <button id="sendButton" class="btn-send">Send</button>
+                        <button id="voiceButton" class="btn-voice" title="Voice Input">🎤</button>
+                    </div>
+                </div>
+            </div>
+
+            <aside class="info-panel">
+                <div class="info-card">
+                    <h3>📞 Contact Information</h3>
+                    <p><strong>Phone:</strong> 1-800-HORIZON</p>
+                    <p><strong>Email:</strong> sales@horizontrailers.com</p>
+                    <p><strong>Hours:</strong> Mon-Fri: 8AM-6PM<br>Sat: 9AM-4PM</p>
+                </div>
+
+                <div class="info-card">
+                    <h3>🏆 Why Choose Us?</h3>
+                    <ul>
+                        <li>30+ years in business</li>
+                        <li>Premium quality materials</li>
+                        <li>Custom fabrication</li>
+                        <li>Nationwide delivery</li>
+                        <li>Industry-leading warranty</li>
+                    </ul>
+                </div>
+
+                <div class="info-card">
+                    <h3>📦 Product Categories</h3>
+                    <ul>
+                        <li>Enclosed Cargo Trailers</li>
+                        <li>Utility Trailers</li>
+                        <li>Dump Trailers</li>
+                        <li>Equipment Trailers</li>
+                        <li>Car Haulers</li>
+                        <li>Specialty Trailers</li>
+                    </ul>
+                </div>
+
+                <div class="info-card conversation-stats">
+                    <h3>📊 Session Info</h3>
+                    <p>Messages: <span id="messageCount">0</span></p>
+                    <p>Session: <span id="sessionTime">00:00</span></p>
+                </div>
+            </aside>
+        </main>
+
+        <footer class="footer">
+            <p>&copy; 2025 Horizon Trailers. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+        </footer>
+    </div>
+
+    <script src="js/call-agent.js"></script>
+</body>
+</html>
