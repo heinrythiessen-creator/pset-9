@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horizon Trailers - AI Call Agent</title>
+    <link rel="shortcut icon" href="images/billy.png" />
+    <link rel="stylesheet" href="css/call-agent.css" />
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="logo-section">
+                <h1>🚛 Horizon Trailers</h1>
+                <p class="tagline">AI-Powered Customer Service</p>
+            </div>
+            <a href="index.html" class="home-link">← Back to Home</a>
+        </header>
+
+        <main class="main-content">
+            <div class="agent-card">
+                <div class="agent-header">
+                    <div class="agent-avatar">
+                        <div class="avatar-circle">
+                            <span class="avatar-icon">🎧</span>
+                        </div>
+                        <div class="status-indicator"></div>
+                    </div>
+                    <div class="agent-info">
+                        <h2>Virtual Assistant</h2>
+                        <p class="agent-status">Ready to help you</p>
+                    </div>
+                </div>
+
+                <div class="conversation-container" id="conversationContainer">
+                    <div class="message agent-message">
+                        <div class="message-content">
+                            <p>Hello! Welcome to Horizon Trailers. I'm your virtual assistant. How can I help you today?</p>
+                            <p class="message-suggestions">You can ask me about:</p>
+                            <ul class="suggestions-list">
+                                <li>Trailer types and availability</li>
+                                <li>Rental or purchase options</li>
+                                <li>Pricing and specifications</li>
+                                <li>Scheduling a visit or delivery</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="input-section">
+                    <div class="input-container">
+                        <input 
+                            type="text" 
+                            id="textInput" 
+                            class="text-input" 
+                            placeholder="Type your message or use voice..."
+                            autocomplete="off"
+                        />
+                        <button id="voiceButton" class="voice-button" title="Click to speak">
+                            <span class="mic-icon">🎤</span>
+                        </button>
+                        <button id="sendButton" class="send-button" title="Send message">
+                            <span class="send-icon">➤</span>
+                        </button>
+                    </div>
+                    <div class="voice-status" id="voiceStatus"></div>
+                </div>
+
+                <div class="quick-actions">
+                    <button class="quick-action-btn" data-query="What types of trailers do you have?">
+                        Trailer Types
+                    </button>
+                    <button class="quick-action-btn" data-query="What are your rental rates?">
+                        Rental Rates
+                    </button>
+                    <button class="quick-action-btn" data-query="What are your business hours?">
+                        Business Hours
+                    </button>
+                    <button class="quick-action-btn" data-query="How do I schedule a visit?">
+                        Schedule Visit
+                    </button>
+                </div>
+            </div>
+
+            <div class="info-panel">
+                <div class="info-card">
+                    <h3>📞 Contact Information</h3>
+                    <p><strong>Phone:</strong> (555) 123-4567</p>
+                    <p><strong>Email:</strong> info@horizontrailers.com</p>
+                    <p><strong>Address:</strong> 123 Trailer Way, Commerce City, CO 80022</p>
+                </div>
+                <div class="info-card">
+                    <h3>🕒 Business Hours</h3>
+                    <p><strong>Mon-Fri:</strong> 8:00 AM - 6:00 PM</p>
+                    <p><strong>Saturday:</strong> 9:00 AM - 5:00 PM</p>
+                    <p><strong>Sunday:</strong> Closed</p>
+                </div>
+                <div class="info-card">
+                    <h3>🚚 Our Services</h3>
+                    <ul class="services-list">
+                        <li>Trailer Rentals</li>
+                        <li>Trailer Sales</li>
+                        <li>Custom Orders</li>
+                        <li>Delivery Available</li>
+                        <li>Maintenance & Repairs</li>
+                    </ul>
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>© 2025 Horizon Trailers. All rights reserved.</p>
+            <p class="footer-note">This AI assistant uses Web Speech API for voice interaction</p>
+        </footer>
+    </div>
+
+    <script src="js/call-agent.js"></script>
+</body>
+</html>
