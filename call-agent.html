@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horizon Trailer Factory - Call Agent</title>
+    <link rel="stylesheet" href="css/call-agent.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo-section">
+                <h1>Horizon Trailer Factory</h1>
+                <p class="tagline">Quality Trailers Since 1985</p>
+            </div>
+            <div class="agent-status">
+                <span class="status-indicator" id="statusIndicator"></span>
+                <span id="statusText">Ready</span>
+            </div>
+        </header>
+
+        <main>
+            <div class="chat-container">
+                <div class="chat-header">
+                    <h2>AI Call Agent</h2>
+                    <button id="clearChat" class="btn-secondary">Clear History</button>
+                </div>
+
+                <div class="chat-messages" id="chatMessages">
+                    <div class="message agent-message">
+                        <div class="message-content">
+                            <strong>Agent:</strong> Hello! Thank you for calling Horizon Trailer Factory. I'm your AI assistant. How can I help you today? I can assist with:
+                            <ul>
+                                <li>Product information and specifications</li>
+                                <li>Pricing and quotes</li>
+                                <li>Custom trailer orders</li>
+                                <li>Warranty and service questions</li>
+                                <li>Parts and accessories</li>
+                                <li>Scheduling appointments</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="chat-input-container">
+                    <div class="input-wrapper">
+                        <textarea
+                            id="customerInput"
+                            placeholder="Type customer inquiry here..."
+                            rows="3"
+                        ></textarea>
+                        <button id="sendButton" class="btn-primary">Send</button>
+                    </div>
+                    <div class="voice-controls">
+                        <button id="voiceButton" class="btn-voice">🎤 Voice Input</button>
+                        <button id="speakButton" class="btn-voice">🔊 Read Response</button>
+                    </div>
+                </div>
+            </div>
+
+            <aside class="sidebar">
+                <div class="quick-info">
+                    <h3>Quick Reference</h3>
+
+                    <div class="info-section">
+                        <h4>Business Hours</h4>
+                        <p>Monday - Friday: 8:00 AM - 6:00 PM</p>
+                        <p>Saturday: 9:00 AM - 4:00 PM</p>
+                        <p>Sunday: Closed</p>
+                    </div>
+
+                    <div class="info-section">
+                        <h4>Contact</h4>
+                        <p>📞 Phone: (555) 123-4567</p>
+                        <p>📧 Email: info@horizontrailers.com</p>
+                        <p>📍 123 Industrial Park Dr, Your City, ST 12345</p>
+                    </div>
+
+                    <div class="info-section">
+                        <h4>Popular Models</h4>
+                        <ul class="model-list">
+                            <li><strong>Cargo Master 6x12</strong> - $3,299</li>
+                            <li><strong>Utility Pro 7x14</strong> - $4,599</li>
+                            <li><strong>Equipment Hauler 8x20</strong> - $6,899</li>
+                            <li><strong>Flatbed 8.5x24</strong> - $7,499</li>
+                            <li><strong>Enclosed Car 8.5x24</strong> - $9,999</li>
+                        </ul>
+                    </div>
+
+                    <div class="info-section">
+                        <h4>Quick Actions</h4>
+                        <button class="quick-action" data-query="What trailer models do you have?">View Models</button>
+                        <button class="quick-action" data-query="I need a quote for a custom trailer">Get Quote</button>
+                        <button class="quick-action" data-query="What is your warranty policy?">Warranty Info</button>
+                        <button class="quick-action" data-query="Do you offer financing?">Financing</button>
+                    </div>
+                </div>
+
+                <div class="call-log">
+                    <h4>Call Summary</h4>
+                    <div id="callSummary">
+                        <p class="placeholder">Call summary will appear here...</p>
+                    </div>
+                    <button id="exportLog" class="btn-secondary">Export Call Log</button>
+                </div>
+            </aside>
+        </main>
+    </div>
+
+    <script src="js/call-agent.js"></script>
+</body>
+</html>
